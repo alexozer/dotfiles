@@ -12,8 +12,8 @@ vim.opt.number = true
 -- vim.opt.relativenumber = true
 vim.opt.signcolumn = 'yes'
 vim.opt.showmode = false
-vim.opt.list = true
-vim.opt.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
+-- vim.opt.list = true
+-- vim.opt.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
 
 -- Search
 vim.opt.ignorecase = true
@@ -145,26 +145,20 @@ vim.pack.add({
   { src = 'https://github.com/MagicDuck/grug-far.nvim' },
   -- markdown-toggle works very well, will re-enable when I have a use-case
   -- { src = 'https://github.com/roodolv/markdown-toggle.nvim' },
-  -- { src = 'https://github.com/nvim-tree/nvim-web-devicons' }
+  { src = 'https://github.com/nvim-tree/nvim-web-devicons' }
 })
 
 --
 -- Colorscheme config
 --
 
--- vim.cmd.colorscheme('carbonfox')
+vim.cmd.colorscheme('carbonfox')
 -- vim.cmd.colorscheme('embark')
--- vim.cmd.colorscheme('monokai')
--- require('monokai').setup({ italics = false })
--- vim.api.nvim_set_hl(0, 'PmenuSel', { bg = '#606060' })
--- vim.api.nvim_set_hl(0, 'PmenuSbar', { bg = '#606060' })
--- vim.api.nvim_set_hl(0, 'PmenuThumb', { bg = '#606060' })
--- vim.api.nvim_set_hl(0, 'WinSeparator', { fg = '#333842' })
-require('bamboo').load()
-require('bamboo').setup({
+-- require('bamboo').load()
+-- require('bamboo').setup({
   -- style = 'multiplex',
-})
-vim.cmd.colorscheme('bamboo')
+-- })
+-- vim.cmd.colorscheme('bamboo')
 
 --
 -- Misc

@@ -30,6 +30,7 @@ alias lzd=lazydocker
 alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"
 alias vim="$EDITOR"
 alias svim="sudo -E $EDITOR"
+alias ssh='ghostty +ssh --'
 
 # Source secrets
 test -f ~/.secrets.sh && source ~/.secrets.sh

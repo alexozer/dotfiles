@@ -8,3 +8,5 @@ keybind = shift+enter=text:\n
 maximize = true
 theme = Moonfly
 unfocused-split-opacity = 0.85
+clipboard-paste-protection = false
+clipboard-read = allow
